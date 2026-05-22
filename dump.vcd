@@ -1,0 +1,290 @@
+$date
+	Fri May 22 14:33:35 2026
+$end
+
+$version
+	Synopsys VCS version X-2025.06-SP1_Full64
+$end
+
+$timescale
+	1ns
+$end
+
+$comment Csum: 1 2c61f6693541ce2b $end
+
+
+$scope module $unit $end
+$upscope $end
+
+
+$scope module top $end
+$var reg 1 ! PCLK $end
+$var reg 1 " PRESETn $end
+
+$scope begin unnamed$$_vcs_5 $end
+$upscope $end
+
+
+$scope begin unnamed$$_vcs_0 $end
+$upscope $end
+
+
+$scope begin unnamed$$_vcs_1 $end
+$upscope $end
+
+
+$scope begin unnamed$$_vcs_2 $end
+$upscope $end
+
+
+$scope begin unnamed$$_vcs_3 $end
+$upscope $end
+
+
+$scope begin unnamed$$_vcs_4 $end
+$upscope $end
+
+
+$scope module vif $end
+$var reg 1 # PCLK $end
+$var reg 1 $ PRESETn $end
+$var reg 16 % PADDR [15:0] $end
+$var reg 3 & PPROT [2:0] $end
+$var reg 1 ' PSELx $end
+$var reg 1 ( PENABLE $end
+$var reg 1 ) PWRITE $end
+$var reg 32 * PWDATA [31:0] $end
+$var reg 4 + PSTRB [3:0] $end
+$var reg 1 , PWAKEUP $end
+$var reg 1 - PREADY $end
+$var reg 32 . PRDATA [31:0] $end
+$var reg 1 / PSLVERR $end
+$upscope $end
+
+
+$scope module dut $end
+$var wire 1 0 PCLK $end
+$var wire 1 1 PRESETn $end
+$var wire 16 2 PADDR [15:0] $end
+$var wire 3 3 PPROT [2:0] $end
+$var wire 1 4 PSELx $end
+$var wire 1 5 PENABLE $end
+$var wire 1 6 PWRITE $end
+$var wire 32 7 PWDATA [31:0] $end
+$var wire 4 8 PSTRB [3:0] $end
+$var wire 1 9 PWAKEUP $end
+$var reg 1 : PREADY $end
+$var reg 32 ; PRDATA [31:0] $end
+$var reg 1 < PSLVERR $end
+$var reg 2 = state [1:0] $end
+$var reg 2 > next_state [1:0] $end
+
+$scope task acess_t $end
+
+$scope begin unnamed$$_0 $end
+$upscope $end
+
+$upscope $end
+
+
+$scope begin unnamed$$_0 $end
+$upscope $end
+
+
+$scope begin unnamed$$_1 $end
+$upscope $end
+
+$upscope $end
+
+$upscope $end
+
+
+$scope module uvm_pkg $end
+$var time 64 ? setting_offset $end
+$var reg 32 @ uvm_global_random_seed [31:0] $end
+$var reg 32 A UVM_UNBOUNDED_CONNECTIONS [31:0] $end
+$var reg 1 B uvm_start_uvm_declarations $end
+$var reg 32 C setting_verbosity [31:0] $end
+$var reg 1 D is_verdi_set_verbosity_called $end
+$upscope $end
+
+$enddefinitions $end
+
+#0
+$dumpvars
+0D
+1B
+bxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx ?
+b11111111111111111111111111111111 A
+b00000000000000000000000000000000 C
+b01000010000001111100110001000111 @
+1!
+0"
+b00000000000000000000000000000000 .
+bxxxx +
+bxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx *
+bxxx &
+bxxxxxxxxxxxxxxxx %
+0:
+0<
+b00000000000000000000000000000000 ;
+b00 >
+b00 =
+bxxxxxxxxxxxxxxxx 2
+bxxx 3
+bxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx 7
+bxxxx 8
+10
+05
+01
+04
+19
+x6
+1#
+0$
+0(
+0-
+0'
+0/
+1,
+x)
+$end
+#5
+0!
+0#
+00
+#10
+1!
+1#
+10
+#15
+0!
+0#
+00
+#20
+1"
+1$
+11
+1!
+1#
+10
+1)
+16
+#25
+0!
+0#
+00
+#30
+1!
+1#
+10
+1'
+14
+b0000000000100110 %
+b0000000000100110 2
+b00000000000000000000000000110001 *
+b00000000000000000000000000110001 7
+b1011 +
+b1011 8
+b000 &
+b000 3
+b01 >
+#35
+0!
+0#
+00
+#40
+1!
+1#
+10
+1(
+15
+b01 =
+1:
+1-
+b10 >
+#45
+0!
+0#
+00
+#50
+1!
+1#
+10
+0'
+04
+0(
+05
+b10 =
+b00 >
+0:
+0-
+0)
+06
+#55
+0!
+0#
+00
+#60
+1!
+1#
+10
+1'
+14
+b00000000000000000000000000011100 *
+b00000000000000000000000000011100 7
+b0011 +
+b0011 8
+b00 =
+b01 >
+#65
+0!
+0#
+00
+#70
+1!
+1#
+10
+1(
+15
+b01 =
+1:
+1-
+b10 >
+b00000000111111110000000000110001 ;
+b00000000111111110000000000110001 .
+#75
+0!
+0#
+00
+#80
+1!
+1#
+10
+0'
+04
+0(
+05
+b10 =
+b00 >
+b00000000000000000000000000000000 ;
+b00000000000000000000000000000000 .
+0:
+0-
+#85
+0!
+0#
+00
+#90
+1!
+1#
+10
+b00 =
+#95
+0!
+0#
+00
+#100
+1!
+1#
+10

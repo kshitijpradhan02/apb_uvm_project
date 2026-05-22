@@ -1,0 +1,1 @@
+  CREATE_STREAM @0 {NAME:seq_w_r T:Transactions SCOPE:uvm_test_top.env.agt.seqr STREAM:605}

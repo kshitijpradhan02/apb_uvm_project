@@ -1,0 +1,1 @@
+-w  -pipe -fPIC -DVCS -O -I/apps/vcsmx/vcs/X-2025.06-SP1/include   
